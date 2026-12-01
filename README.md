@@ -211,3 +211,4 @@ Set a temporary API key:
 export GITHUB_TOKEN="your-token"
 python reconlite.py --check-keys
 ```
+<img width="1133" height="593" alt="recon" src="https://github.com/user-attachments/assets/40867ba6-1ea6-4b9c-81d0-9bf63c968c4f" />
