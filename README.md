@@ -23,6 +23,7 @@ ReconLite is a cross-platform passive subdomain reconnaissance tool for Windows,
 git clone https://github.com/vinayakgehlot05-gif/Reconlite.git
 cd ReconLite
 python -m pip install -r requirements.txt
+apt install -y python3-requests
 ```
 
 On Windows, you can use `py` instead of `python`:
