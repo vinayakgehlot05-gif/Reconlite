@@ -20,7 +20,7 @@ ReconLite is a cross-platform passive subdomain reconnaissance tool for Windows,
 ## Installation
 
 ```bash
-git clone https://github.com/vinayakgehlot05-gif/Reconlite.git
+git clone https://github.com/YOUR_USERNAME/ReconLite.git
 cd ReconLite
 python -m pip install -r requirements.txt
 ```
@@ -139,3 +139,74 @@ Use ReconLite only on domains and systems you own or are authorized to test. Pas
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+## Windows Command Prompt (CMD)
+
+Open **Command Prompt** in the project folder:
+
+```bat
+cd /d D:\ReconLite
+py -m pip install -r requirements.txt
+py reconlite.py -h
+```
+
+Scan a domain:
+
+```bat
+py reconlite.py -d example.com
+```
+
+Set a temporary API key:
+
+```bat
+set GITHUB_TOKEN=your-token
+py reconlite.py --check-keys
+```
+
+## Windows PowerShell
+
+Open **PowerShell** in the project folder:
+
+```powershell
+cd D:\ReconLite
+py -m pip install -r requirements.txt
+py .\reconlite.py -h
+```
+
+Scan a domain:
+
+```powershell
+py .\reconlite.py -d example.com
+```
+
+Set a temporary API key:
+
+```powershell
+$env:GITHUB_TOKEN = "your-token"
+py .\reconlite.py --check-keys
+```
+
+## macOS Terminal
+
+Open **Terminal** and run:
+
+```bash
+cd /path/to/ReconLite
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python reconlite.py -h
+```
+
+Scan a domain:
+
+```bash
+python reconlite.py -d example.com
+```
+
+Set a temporary API key:
+
+```bash
+export GITHUB_TOKEN="your-token"
+python reconlite.py --check-keys
+```
